@@ -13,7 +13,7 @@ tags:
   - "agents"
 cover:
   image: "/images/blog/your-ai-agent-doesnt-need-less-power-it-needs-a-smaller-blast-radius/docker-sbx.png"
-  alt: "Docker SBX with the Docker whale logo"
+  alt: "Docker Sandboxes logo on a blue and purple gradient background"
 video: "https://www.wearedevelopers.com/videos/100446-rm-rf-horror-stories-from-unsandboxed-ai-agents-and-how-docker-fixes-this"
 ---
 
